@@ -1,0 +1,99 @@
+{
+  "funil": "lovetrack-zap",
+  "idioma": "en",
+  "paginas": [
+    { "nome": "Entrada", "caminho": "index.html", "ordem": 0 },
+    { "nome": "Alvo", "caminho": "alvo.html", "ordem": 1 },
+    { "nome": "Pentest", "caminho": "pentest.html", "ordem": 2 },
+    { "nome": "Instagram", "caminho": "instagram.html", "ordem": 3 },
+    { "nome": "Relatorio", "caminho": "relatorio.html", "ordem": 4 },
+    { "nome": "Front CTA", "caminho": "cta.html", "ordem": 5 },
+    { "nome": "Upsell 1", "caminho": "upsell/up1", "ordem": 6 },
+    { "nome": "Upsell 2", "caminho": "upsell/up2", "ordem": 7 },
+    { "nome": "Upsell 3", "caminho": "upsell/up3", "ordem": 8 },
+    { "nome": "Upsell 4", "caminho": "upsell/up4", "ordem": 9 },
+    { "nome": "Upsell 5", "caminho": "upsell/up5", "ordem": 10 },
+    { "nome": "Upsell 6", "caminho": "upsell/up6", "ordem": 11 },
+    { "nome": "Upsell 7", "caminho": "upsell/up7", "ordem": 12 },
+    { "nome": "Obrigado", "caminho": "upsell/thankyou", "ordem": 13 }
+  ],
+  "checkouts": [
+    {
+      "idioma": "en",
+      "pagina": "cta.html",
+      "chave": "zap",
+      "url": "https://go.centerpag.com/PPU38CQIJ6R?upsell=true",
+      "product_code": "PPU38CQIJ6R"
+    },
+    {
+      "idioma": "en",
+      "pagina": "cta.html",
+      "chave": "br",
+      "url": "https://go.centerpag.com/PPU38CQIJ6Q?upsell=true",
+      "product_code": "PPU38CQIJ6Q"
+    },
+    {
+      "idioma": "en",
+      "pagina": "relatorio.html",
+      "chave": "relatoriozap",
+      "url": "https://go.centerpag.com/PPU38CQIJ6R?upsell=true",
+      "product_code": "PPU38CQIJ6R"
+    },
+    {
+      "idioma": "en",
+      "pagina": "relatorio.html",
+      "chave": "relatoriobr",
+      "url": "https://go.centerpag.com/PPU38CQIJ6Q?upsell=true",
+      "product_code": "PPU38CQIJ6Q"
+    },
+    {
+      "idioma": "en",
+      "pagina": "upsell/up1",
+      "chave": "up1",
+      "url": "https://go.centerpag.com/PPU38CQIE95?upsell=true",
+      "product_code": "PPU38CQIE95"
+    },
+    {
+      "idioma": "en",
+      "pagina": "upsell/up2",
+      "chave": "up2",
+      "url": "https://api.paggins.com/offers/daeb433b-f3ef-4ab5-9c28-c392f0f6fd21/accept?offerProductId=7b16ef6d-a1d6-4ff8-ae8b-d3885e66326d",
+      "product_code": "7b16ef6d-a1d6-4ff8-ae8b-d3885e66326d"
+    },
+    {
+      "idioma": "en",
+      "pagina": "upsell/up3",
+      "chave": "up3",
+      "url": "https://api.paggins.com/offers/7ac5a8b4-0ff1-445a-9c4d-608895bb421d/accept?offerProductId=84b4e35a-15b1-4283-858c-1feac0f25249",
+      "product_code": "84b4e35a-15b1-4283-858c-1feac0f25249"
+    },
+    {
+      "idioma": "en",
+      "pagina": "upsell/up4",
+      "chave": "up4",
+      "url": "https://api.paggins.com/offers/6bf8fbe3-bbf8-406d-b15e-666a0313bca7/accept?offerProductId=b795e314-5715-4846-82b4-445e0125f96e",
+      "product_code": "b795e314-5715-4846-82b4-445e0125f96e"
+    },
+    {
+      "idioma": "en",
+      "pagina": "upsell/up5",
+      "chave": "up5",
+      "url": "https://api.paggins.com/offers/27c8d5e4-c799-4925-a745-9c156121d992/accept?offerProductId=d98700ac-1dfb-41fc-889c-e1cc1d146fb5",
+      "product_code": "d98700ac-1dfb-41fc-889c-e1cc1d146fb5"
+    },
+    {
+      "idioma": "en",
+      "pagina": "upsell/up6",
+      "chave": "up6",
+      "url": "https://api.paggins.com/offers/88d3ad97-5d63-48b5-aa14-400b528a01a5/accept?offerProductId=67857dba-a7b7-4380-add8-e6e26323fdeb",
+      "product_code": "67857dba-a7b7-4380-add8-e6e26323fdeb"
+    },
+    {
+      "idioma": "en",
+      "pagina": "upsell/up7",
+      "chave": "up7",
+      "url": "https://api.paggins.com/offers/fda81bb7-6c08-4baa-b611-75bf623b5e69/accept?offerProductId=d5a7ed54-ff9f-4c72-bf89-094d11114dfd",
+      "product_code": "d5a7ed54-ff9f-4c72-bf89-094d11114dfd"
+    }
+  ]
+}

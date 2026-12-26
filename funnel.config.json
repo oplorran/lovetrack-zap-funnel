@@ -1,0 +1,31 @@
+{
+  "nome": "LoveTrack Zap",
+  "funil": "lovetrack-zap",
+  "descricao": "Funil LoveTrack Zap (site separado), sobre o molde Express da Cupula Manager.",
+  "pixelPadraoEnv": "FB_PIXEL_ID",
+  "apiCliente": "local",
+  "cloaking": {
+    "ativo": false,
+    "bloquearPaises": [],
+    "bloquearDesktop": false,
+    "exigirClique": false
+  },
+  "hub": [
+    { "nome": "Ingles", "rota": "/en/" },
+    { "nome": "Planos", "rota": "/en/cta.html" }
+  ],
+  "robo": {
+    "rotaConfig": "/api/insta/config",
+    "chaveLead": "insta_lead_captured",
+    "generoPadrao": "female",
+    "seletorTelefone": "#iPhone",
+    "seletorCodigoPais": "#ddiSelect",
+    "seletorUsuario": "",
+    "seletorIniciar": "#psBtn",
+    "seletorGenero": ".g-btn",
+    "seletorSpy": "",
+    "fnGenero": "",
+    "fnIniciar": "",
+    "seletorAvancar": "#ctaBtn"
+  }
+}

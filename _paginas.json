@@ -1,0 +1,16 @@
+[
+  { "funil": "lovetrack-zap", "nome": "Entrada", "caminho": "index.html", "ordem": 0 },
+  { "funil": "lovetrack-zap", "nome": "Alvo", "caminho": "alvo.html", "ordem": 1 },
+  { "funil": "lovetrack-zap", "nome": "Pentest", "caminho": "pentest.html", "ordem": 2 },
+  { "funil": "lovetrack-zap", "nome": "Instagram", "caminho": "instagram.html", "ordem": 3 },
+  { "funil": "lovetrack-zap", "nome": "Relatorio", "caminho": "relatorio.html", "ordem": 4 },
+  { "funil": "lovetrack-zap", "nome": "Front CTA", "caminho": "cta.html", "ordem": 5 },
+  { "funil": "lovetrack-zap", "nome": "Upsell 1", "caminho": "upsell/up1", "ordem": 6 },
+  { "funil": "lovetrack-zap", "nome": "Upsell 2", "caminho": "upsell/up2", "ordem": 7 },
+  { "funil": "lovetrack-zap", "nome": "Upsell 3", "caminho": "upsell/up3", "ordem": 8 },
+  { "funil": "lovetrack-zap", "nome": "Upsell 4", "caminho": "upsell/up4", "ordem": 9 },
+  { "funil": "lovetrack-zap", "nome": "Upsell 5", "caminho": "upsell/up5", "ordem": 10 },
+  { "funil": "lovetrack-zap", "nome": "Upsell 6", "caminho": "upsell/up6", "ordem": 11 },
+  { "funil": "lovetrack-zap", "nome": "Upsell 7", "caminho": "upsell/up7", "ordem": 12 },
+  { "funil": "lovetrack-zap", "nome": "Obrigado", "caminho": "upsell/thankyou", "ordem": 13 }
+]
