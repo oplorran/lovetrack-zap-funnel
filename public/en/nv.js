@@ -1896,7 +1896,7 @@ function buildOffer(){
       +'<div class="tx"><b>'+dms+' conversations</b> with these people — unlimited access with Lifetime</div>';
     pw.style.display='';
   }else pw.style.display='none';
-  // Single Report ($47)
+  // Single Report ($69)
   if($('basicList'))$('basicList').innerHTML=[
     '<b>1 report, 1 time</b> — 1 WhatsApp number',
     'Scan runs once — no future access',
@@ -2013,7 +2013,7 @@ function goPlans(){var c=$('ctaCard');if(c)c.scrollIntoView({behavior:'smooth',b
 
 // Mesmos parâmetros do checkout.js do lovetrackinsta: o postback da PerfectPay casa a venda
 // com o lead/anúncio por vid/sck, e-mail, fbc/fbp e UTMs (UTMify exige o "|" cru)
-var PRICE={zap:47,br:37,vip:297,relatoriozap:47,relatoriobr:37};
+var PRICE={zap:69,br:49,vip:297,relatoriozap:69,relatoriobr:49};
 // Mesmo look-alike do checkout.js do lovetrackinsta: o servidor guarda esta variação em email_checkout para casar o Purchase
 function zsEmailLookalike(e){return e;}
 function paginaCheckout(){
